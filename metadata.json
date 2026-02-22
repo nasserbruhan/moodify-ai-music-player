@@ -1,0 +1,7 @@
+{
+  "name": "MoodTune AI",
+  "description": "An AI-powered music player that recommends songs based on your facial expressions and mood.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
